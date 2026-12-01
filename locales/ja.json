@@ -45,7 +45,7 @@
   "tab2_title": "3. 1分セットアップウィザード",
   "tab3_title": "4. 履歴とSlack / Teams共有",
   "tab4_title": "5. 設定と4つのAIエンジン",
-  "demo_media_note": "v3.0デモ：GitHub・Linear・Notion・ClickUp・Slackへ1クリックでバグ報告を出力",
+  "demo_media_note": "ライブデモ v3.0 (39秒)：1クリック → Claude AI + 404ログ → GitHub Issue & Jiraチケット",
   "demo_download_label": "直接ファイル:",
   "pricing_tag": "シンプルで明瞭な料金体系",
   "pricing_title": "無料でスタート、必要に応じてアップグレード",
