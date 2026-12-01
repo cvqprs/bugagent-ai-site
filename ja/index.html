@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BugAgent AI - 自律型AI QAエージェント & Jiraバグ報告ツール</title>
+  <title>BugAgent AI — Jira・GitHub・Linear・Notion向けAIバグ報告</title>
   <meta name="description" content="バグ報告を自動化。Zero-PIIの操作履歴（Click Breadcrumbs）を受動記録し、画面キャプチャや404/500ログをClaude・Gemini・OpenAI・ローカルOllamaで解析して数秒でJira起票。">
   <link rel="canonical" href="https://bugagentai.com/ja/">
   <link rel="alternate" hreflang="x-default" href="https://bugagentai.com/">
@@ -19,8 +19,8 @@
   <meta property="og:site_name" content="BugAgent AI">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bugagentai.com/ja/">
-  <meta property="og:title" content="BugAgent AI - 自律型AI QAエージェント & Jiraバグ報告ツール">
-  <meta property="og:description" content="Zero-PII Auto-Repro Click Breadcrumbs、404/500ログ＆スクリーンショットをClaude・Gemini・OpenAI・ローカルOllamaで解析し3秒でJira起票。">
+  <meta property="og:title" content="BugAgent AI — Jira・GitHub・Linear・Notion向けAIバグ報告">
+  <meta property="og:description" content="Zero-PII自動再現ステップ・404/500ログ・スクリーンショットをClaude・Gemini・OpenAI・ローカルOllamaで解析し、Jira・GitHub・Linear・Notionへ出力。">
   <meta property="og:image" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
   <meta property="og:image:secure_url" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -32,8 +32,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:domain" content="bugagentai.com">
   <meta name="twitter:url" content="https://bugagentai.com/ja/">
-  <meta name="twitter:title" content="BugAgent AI - 自律型AI QAエージェント & Jiraバグ報告ツール">
-  <meta name="twitter:description" content="Zero-PII Auto-Repro Click Breadcrumbs、404/500ログ＆スクリーンショットをClaude・Gemini・OpenAI・ローカルOllamaで解析し3秒でJira起票。">
+  <meta name="twitter:title" content="BugAgent AI — Jira・GitHub・Linear・Notion向けAIバグ報告">
+  <meta name="twitter:description" content="Zero-PII自動再現ステップ・404/500ログ・スクリーンショットをClaude・Gemini・OpenAI・ローカルOllamaで解析し、Jira・GitHub・Linear・Notionへ出力。">
   <meta name="twitter:image" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
 
   <!-- Umami Cloud Privacy-Friendly Analytics -->
@@ -50,19 +50,20 @@
     "inLanguage": "ja",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Google Chrome, macOS, Windows, Linux, ChromeOS",
-    "softwareVersion": "1.6.0",
+    "softwareVersion": "3.0.0",
     "description": "バグ報告を自動化。Zero-PIIの操作履歴（Click Breadcrumbs）を受動記録し、画面キャプチャや404/500ログをClaude・Gemini・OpenAI・ローカルOllamaで解析して数秒でJira起票。",
     "image": "https://bugagentai.com/assets/og-image-1200x630.jpg",
     "downloadUrl": "https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl",
     "screenshot": [
-      "https://bugagentai.com/assets/screenshot-1-visual-bug-capture-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-2-onboarding-wizard-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-3-dual-ai-settings-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-4-recent-issues-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-5-global-shortcuts-1280x800.jpg"
+      "https://bugagentai.com/assets/screenshot-1-jira-ai-bug-capture-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-2-github-linear-notion-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-3-1-minute-onboarding-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-4-recent-submissions-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-5-settings-byok-ollama-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-6-help-tutorials-1280x800.jpg"
     ],
     "featureList": [
-      "One-Click Visual Bug Capture & Drag-and-Drop Screenshots",
+      "One-Click Visual Bug Capture & Universal Markdown Export (GitHub, Linear, Notion, ClickUp & Slack)",
       "Automated Environment Specs Detection (OS, Browser, Viewport, Screen Resolution)",
       "4-Engine AI Vision Hub (Anthropic Claude, Google Gemini 3.8 Flash, OpenAI GPT-4o & Local Ollama)",
       "100% Client-Side BYOK Local Storage and Zero Telemetry (100% Offline Ollama Option)",
@@ -1209,7 +1210,7 @@
   <section class="hero">
     <div class="container">
       <div class="badge-pill">
-        <span>🚀 v2.0.0新機能: ZERO-PII AUTO-REPRO RECORDER (操作履歴) & 動的JIRA課題タイプ対応</span>
+        <span>🚀 v3.0.0新機能：GITHUB・LINEAR・NOTION・SLACK出力（JIRA不要）+ 自動再現</span>
         <span class="badge-dot" aria-hidden="true">•</span>
         <span>完全なプライバシー (BYOK & ローカルAI)</span>
       </div>
@@ -1235,7 +1236,7 @@
           </div>
           <div class="browser-url-bar">https://acme-store.com/checkout • BugAgent AI でテスト中 (Claude, Gemini, OpenAI & Ollama)</div>
         </div>
-        <img src="../assets/screenshot-1-visual-bug-capture-1280x800.jpg" width="1280" height="800" fetchpriority="high" decoding="async" alt="BugAgent AI Visual Bug Capture with Claude, Gemini, OpenAI, and Ollama in Chrome">
+        <img src="../assets/screenshot-1-jira-ai-bug-capture-1280x800.jpg" width="1280" height="800" fetchpriority="high" decoding="async" alt="BugAgent AI v3.0 Visual Bug Capture for Jira, GitHub, Linear &amp; Notion">
       </div>
     </div>
   </section>
@@ -1317,12 +1318,13 @@
       </div>
 
       <div class="showcase-tabs">
-        <button type="button" class="tab-btn active" onclick="switchTab(0)">▶ v2.0 ライブ動画デモ</button>
-        <button type="button" class="tab-btn" onclick="switchTab(1)">1. Auto-Repro操作履歴 & バグ作成 (v2.0)</button>
-        <button type="button" class="tab-btn" onclick="switchTab(2)">2. 1分間オンボーディング</button>
-        <button type="button" class="tab-btn" onclick="switchTab(3)">3. 4エンジンAI & Ollama設定</button>
-        <button type="button" class="tab-btn" onclick="switchTab(4)">4. Jira送信履歴・共有</button>
-        <button type="button" class="tab-btn" onclick="switchTab(5)">5. ローカルAIとガイド</button>
+        <button type="button" class="tab-btn active" onclick="switchTab(0)">▶ v3.0 ライブ動画デモ</button>
+        <button type="button" class="tab-btn" onclick="switchTab(1)">1. Jira AIバグキャプチャ (v3.0)</button>
+        <button type="button" class="tab-btn" onclick="switchTab(2)">2. GitHub・Linear・Notion出力</button>
+        <button type="button" class="tab-btn" onclick="switchTab(3)">3. 1分セットアップウィザード</button>
+        <button type="button" class="tab-btn" onclick="switchTab(4)">4. 履歴とSlack / Teams共有</button>
+        <button type="button" class="tab-btn" onclick="switchTab(5)">5. 設定と4つのAIエンジン</button>
+        <button type="button" class="tab-btn" onclick="switchTab(6)">6. ヘルプと40秒動画ガイド</button>
       </div>
 
       <div class="showcase-display">
@@ -1338,21 +1340,22 @@
           preload="metadata"
           width="1280"
           height="720"
-          poster="../assets/demo-poster-v2.0-1280x720.jpg"
+          poster="../assets/demo-poster-v3.0-1280x720.jpg"
         >
-          <source src="../assets/bugagent-ai-demo-v2.0.mp4" type="video/mp4">
+          <source src="../assets/bugagent-ai-demo-v3.0.mp4" type="video/mp4">
           <a href="../assets/bugagent-ai-demo-v1.6.gif">BugAgent AI Demo</a>
         </video>
-        <img id="shot-1" class="showcase-media" src="../assets/screenshot-1-visual-bug-capture-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Visual Bug Capture with Claude, Gemini, OpenAI &amp; Ollama in BugAgent AI">
-        <img id="shot-2" class="showcase-media" src="../assets/screenshot-2-onboarding-wizard-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="1-Minute Onboarding Wizard in BugAgent AI">
-        <img id="shot-3" class="showcase-media" src="../assets/screenshot-3-dual-ai-settings-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="4-Engine AI Settings and Jira Connection">
-        <img id="shot-4" class="showcase-media" src="../assets/screenshot-4-recent-issues-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Recent History and In-Browser View">
-        <img id="shot-5" class="showcase-media" src="../assets/screenshot-5-global-shortcuts-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Knowledge Base and Global Shortcuts">
+        <img id="shot-1" class="showcase-media" src="../assets/screenshot-1-jira-ai-bug-capture-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Visual Bug Capture with Claude, Gemini, OpenAI &amp; Ollama in BugAgent AI v3.0">
+        <img id="shot-2" class="showcase-media" src="../assets/screenshot-2-github-linear-notion-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Export Bug Reports to GitHub, Linear &amp; Notion in 1 Click">
+        <img id="shot-3" class="showcase-media" src="../assets/screenshot-3-1-minute-onboarding-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="1-Minute Onboarding Wizard in BugAgent AI">
+        <img id="shot-4" class="showcase-media" src="../assets/screenshot-4-recent-submissions-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Recent Submissions and Slack/Teams Sharing">
+        <img id="shot-5" class="showcase-media" src="../assets/screenshot-5-settings-byok-ollama-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Settings, Free Tier &amp; 4-Engine AI Configuration">
+        <img id="shot-6" class="showcase-media" src="../assets/screenshot-6-help-tutorials-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Built-in Help Guides &amp; 40s Video Tutorials">
         <div class="showcase-media-bar">
-          <span>v2.0 デモ：操作履歴 + HTTP 404 → Claude解析 → Jira起票</span>
+          <span>v3.0デモ：GitHub・Linear・Notion・ClickUp・Slackへ1クリックでバグ報告を出力</span>
           <div class="showcase-media-links">
             <span>直接ファイル:</span>
-            <a class="media-pill-link" href="../assets/bugagent-ai-demo-v2.0.mp4" target="_blank" rel="noopener" data-umami-event="Demo Video Open MP4">MP4 (1.9 MB)</a>
+            <a class="media-pill-link" href="../assets/bugagent-ai-demo-v3.0.mp4" target="_blank" rel="noopener" data-umami-event="Demo Video Open MP4">MP4 (1.4 MB)</a>
             <a class="media-pill-link" href="https://www.youtube.com/@BugAgentAI?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=showcase_yt" target="_blank" rel="noopener" data-umami-event="YouTube Channel (Showcase)">▶ YouTube (@BugAgentAI)</a>
           </div>
         </div>
