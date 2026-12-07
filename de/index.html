@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bugagentai.com/de/">
   <meta property="og:title" content="BugAgent AI — KI-Fehlerberichte für Jira, GitHub, Linear & Notion">
-  <meta property="og:description" content="Zero-PII Auto-Repro Klickpfade, 404/500-Logs & Screenshots analysiert von Claude, Gemini, OpenAI & lokalem Ollama für Jira, GitHub, Linear & Notion.">
+  <meta property="og:description" content="Bug-Reports mit 1 Klick direkt an GitHub Issues, Linear, Jira & Notion — mit Zero-PII Klickpfaden, 404/500-Logs & Claude, Gemini, OpenAI oder lokalem Ollama.">
   <meta property="og:image" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
   <meta property="og:image:secure_url" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -33,7 +33,7 @@
   <meta name="twitter:domain" content="bugagentai.com">
   <meta name="twitter:url" content="https://bugagentai.com/de/">
   <meta name="twitter:title" content="BugAgent AI — KI-Fehlerberichte für Jira, GitHub, Linear & Notion">
-  <meta name="twitter:description" content="Zero-PII Auto-Repro Klickpfade, 404/500-Logs & Screenshots analysiert von Claude, Gemini, OpenAI & lokalem Ollama für Jira, GitHub, Linear & Notion.">
+  <meta name="twitter:description" content="Bug-Reports mit 1 Klick direkt an GitHub Issues, Linear, Jira & Notion — mit Zero-PII Klickpfaden, 404/500-Logs & Claude, Gemini, OpenAI oder lokalem Ollama.">
   <meta name="twitter:image" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
 
   <!-- Umami Cloud Privacy-Friendly Analytics -->
@@ -50,20 +50,19 @@
     "inLanguage": "de",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Google Chrome, macOS, Windows, Linux, ChromeOS",
-    "softwareVersion": "3.0.0",
+    "softwareVersion": "4.0.1",
     "description": "Automatisiere Software-Fehlerberichte. Zero-PII Click-Breadcrumbs passiv aufzeichnen, Screenshots & 404/500-Logs erfassen, mit Claude, Gemini, OpenAI & lokaler Ollama-KI analysieren und Jira-Tickets in Sekunden erstellen.",
     "image": "https://bugagentai.com/assets/og-image-1200x630.jpg",
     "downloadUrl": "https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl",
     "screenshot": [
-      "https://bugagentai.com/assets/screenshot-1-jira-ai-bug-capture-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-2-github-linear-notion-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-3-1-minute-onboarding-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-4-recent-submissions-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-5-settings-byok-ollama-1280x800.jpg",
-      "https://bugagentai.com/assets/screenshot-6-help-tutorials-1280x800.jpg"
+      "https://bugagentai.com/assets/screenshot-1-multi-tracker-onboarding-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-2-direct-github-linear-api-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-3-updated-ai-models-2026-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-4-multi-platform-history-1280x800.jpg",
+      "https://bugagentai.com/assets/screenshot-5-10s-api-setup-guides-1280x800.jpg"
     ],
     "featureList": [
-      "One-Click Visual Bug Capture & Universal Markdown Export (GitHub, Linear, Notion, ClickUp & Slack)",
+      "Native 1-Click GitHub Issues, Linear GraphQL & Jira REST API + Universal Markdown Export",
       "Automated Environment Specs Detection (OS, Browser, Viewport, Screen Resolution)",
       "4-Engine AI Vision Hub (Anthropic Claude, Google Gemini 3.8 Flash, OpenAI GPT-4o & Local Ollama)",
       "100% Client-Side BYOK Local Storage and Zero Telemetry (100% Offline Ollama Option)",
@@ -1210,7 +1209,7 @@
   <section class="hero">
     <div class="container">
       <div class="badge-pill">
-        <span>🚀 NEU IN v3.0.0: EXPORT FÜR GITHUB, LINEAR, NOTION & SLACK (OHNE JIRA) + AUTO-REPRO</span>
+        <span>🚀 NEU IN v4.0: NATIVES 1-KLICK GITHUB ISSUES & LINEAR API + JIRA & MARKDOWN</span>
         <span class="badge-dot" aria-hidden="true">•</span>
         <span>STRIKTER DATENSCHUTZ (BYOK & LOKALE KI)</span>
       </div>
@@ -1236,7 +1235,7 @@
           </div>
           <div class="browser-url-bar">https://acme-store.com/checkout • Testen mit BugAgent AI (Claude, Gemini, OpenAI & Ollama)</div>
         </div>
-        <img src="../assets/screenshot-1-jira-ai-bug-capture-1280x800.jpg" width="1280" height="800" fetchpriority="high" decoding="async" alt="BugAgent AI v3.0 Visual Bug Capture for Jira, GitHub, Linear &amp; Notion">
+        <img src="../assets/screenshot-1-multi-tracker-onboarding-1280x800.jpg" width="1280" height="800" fetchpriority="high" decoding="async" alt="BugAgent AI v4.0 — One AI QA Tool for Jira, GitHub, Linear &amp; Notion">
       </div>
     </div>
   </section>
@@ -1318,13 +1317,12 @@
       </div>
 
       <div class="showcase-tabs">
-        <button type="button" class="tab-btn active" onclick="switchTab(0)">▶ Live v3.0 Video-Demo</button>
-        <button type="button" class="tab-btn" onclick="switchTab(1)">1. Jira KI-Bug-Erfassung (v3.0)</button>
-        <button type="button" class="tab-btn" onclick="switchTab(2)">2. GitHub, Linear & Notion Export</button>
-        <button type="button" class="tab-btn" onclick="switchTab(3)">3. 1-Minuten-Einrichtung</button>
-        <button type="button" class="tab-btn" onclick="switchTab(4)">4. Verlauf & Slack / Teams</button>
-        <button type="button" class="tab-btn" onclick="switchTab(5)">5. Einstellungen & 4 KI-Engines</button>
-        <button type="button" class="tab-btn" onclick="switchTab(6)">6. Hilfe & 40s Video-Guides</button>
+        <button type="button" class="tab-btn active" onclick="switchTab(0)">▶ Live v4.0 Video-Demo</button>
+        <button type="button" class="tab-btn" onclick="switchTab(1)">1. Multi-Tracker Onboarding (v4.0)</button>
+        <button type="button" class="tab-btn" onclick="switchTab(2)">2. Direktes GitHub & Linear API</button>
+        <button type="button" class="tab-btn" onclick="switchTab(3)">3. 4 KI-Engines (2026)</button>
+        <button type="button" class="tab-btn" onclick="switchTab(4)">4. Multi-Plattform Verlauf</button>
+        <button type="button" class="tab-btn" onclick="switchTab(5)">5. 10s Setup & Video-Guides</button>
       </div>
 
       <div class="showcase-display">
@@ -1340,23 +1338,22 @@
           preload="metadata"
           width="1280"
           height="720"
-          poster="../assets/demo-poster-v3.0-1280x720.jpg"
+          poster="../assets/demo-poster-v4.0-1280x720.jpg"
         >
-          <source src="../assets/bugagent-ai-demo-v3.0.mp4" type="video/mp4">
+          <source src="../assets/bugagent-ai-demo-v4.0.mp4" type="video/mp4">
           <a href="../assets/bugagent-ai-demo-v1.6.gif">BugAgent AI Demo</a>
         </video>
-        <img id="shot-1" class="showcase-media" src="../assets/screenshot-1-jira-ai-bug-capture-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Visual Bug Capture with Claude, Gemini, OpenAI &amp; Ollama in BugAgent AI v3.0">
-        <img id="shot-2" class="showcase-media" src="../assets/screenshot-2-github-linear-notion-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Export Bug Reports to GitHub, Linear &amp; Notion in 1 Click">
-        <img id="shot-3" class="showcase-media" src="../assets/screenshot-3-1-minute-onboarding-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="1-Minute Onboarding Wizard in BugAgent AI">
-        <img id="shot-4" class="showcase-media" src="../assets/screenshot-4-recent-submissions-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Recent Submissions and Slack/Teams Sharing">
-        <img id="shot-5" class="showcase-media" src="../assets/screenshot-5-settings-byok-ollama-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Settings, Free Tier &amp; 4-Engine AI Configuration">
-        <img id="shot-6" class="showcase-media" src="../assets/screenshot-6-help-tutorials-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Built-in Help Guides &amp; 40s Video Tutorials">
+        <img id="shot-1" class="showcase-media" src="../assets/screenshot-1-multi-tracker-onboarding-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="One AI QA Tool for Jira, GitHub, Linear &amp; Notion">
+        <img id="shot-2" class="showcase-media" src="../assets/screenshot-2-direct-github-linear-api-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Create GitHub &amp; Linear Issues in One Click">
+        <img id="shot-3" class="showcase-media" src="../assets/screenshot-3-updated-ai-models-2026-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="4-Engine Vision AI Configuration (Claude, Gemini, OpenAI, Ollama)">
+        <img id="shot-4" class="showcase-media" src="../assets/screenshot-4-multi-platform-history-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Multi-Platform Submission History &amp; Slack/Teams Sharing">
+        <img id="shot-5" class="showcase-media" src="../assets/screenshot-5-10s-api-setup-guides-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Built-in 10s Setup Guides &amp; Video Tutorials">
         <div class="showcase-media-bar">
-          <span>Live-Demo v3.0 (39s): 1 Klick → Claude AI + 404-Logs → GitHub Issue & Jira Ticket</span>
+          <span>Live-Demo v4.0: GitHub PAT & Claude AI verbinden → 1-Klick GitHub Issue mit 404-Logs & Auto-Repro</span>
           <div class="showcase-media-links">
             <span>Direkte Dateien:</span>
-            <a class="media-pill-link" href="../assets/bugagent-ai-demo-v3.0.mp4" target="_blank" rel="noopener" data-umami-event="Demo Video Open MP4">MP4 (4.1 MB)</a>
-            <a class="media-pill-link" href="https://youtu.be/KynEfNyNY3k?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=showcase_yt" target="_blank" rel="noopener" data-umami-event="YouTube Full Demo (Showcase)">▶ Watch on YouTube</a>
+            <a class="media-pill-link" href="../assets/bugagent-ai-demo-v4.0.mp4" target="_blank" rel="noopener" data-umami-event="Demo Video Open MP4">MP4 (2.7 MB)</a>
+            <a class="media-pill-link" href="https://www.youtube.com/watch?v=5hJdVhkEQmI&amp;utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=showcase_yt" target="_blank" rel="noopener" data-umami-event="YouTube Full Demo (Showcase)">▶ Watch on YouTube</a>
           </div>
         </div>
       </div>
