@@ -1170,10 +1170,10 @@
         </div>
       </a>
       <ul class="nav-links">
-        <li><a href="#features">Funcionalidades</a></li>
-        <li><a href="#screenshots">Capturas</a></li>
-        <li><a href="#pricing">Precios</a></li>
-        <li><a href="#support">Instalación & Ayuda</a></li>
+        <li><a href="#features" data-umami-event="nav_features">Funcionalidades</a></li>
+        <li><a href="#screenshots" data-umami-event="click_demo">Capturas</a></li>
+        <li><a href="#pricing" data-umami-event="click_pricing">Precios</a></li>
+        <li><a href="#support" data-umami-event="nav_support">Instalación & Ayuda</a></li>
         <li><a href="https://gist.github.com/cvqprs/127c0052032d3205fc83a11eb70ce0f9" target="_blank" rel="noopener">Privacidad</a></li>
       </ul>
       <div class="nav-actions">
@@ -1222,7 +1222,7 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4"/></svg>
           Añadir a Chrome — Es gratis
         </a>
-        <a href="#screenshots" class="btn btn-outline btn-lg">Ver demo interactiva</a>
+        <a href="#screenshots" class="btn btn-outline btn-lg" data-umami-event="click_demo">Ver demo interactiva</a>
       </div>
 
       <!-- Main Showcase Mockup -->
@@ -1531,9 +1531,9 @@
           <div class="footer-col">
             <h4>Enlaces rápidos</h4>
             <ul>
-              <li><a href="#features">Funcionalidades</a></li>
-              <li><a href="#screenshots">Capturas</a></li>
-              <li><a href="#pricing">Precios</a></li>
+              <li><a href="#features" data-umami-event="nav_features">Funcionalidades</a></li>
+              <li><a href="#screenshots" data-umami-event="click_demo">Capturas</a></li>
+              <li><a href="#pricing" data-umami-event="click_pricing">Precios</a></li>
               <li><a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_footer" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Footer)">Chrome Web Store</a></li>
               <li><a href="https://www.youtube.com/@BugAgentAI?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=footer_yt" target="_blank" rel="noopener" data-umami-event="YouTube Channel (Footer)">Guías en vídeo (YouTube)</a></li>
             </ul>
@@ -1541,7 +1541,7 @@
           <div class="footer-col">
             <h4>Aspectos legales y RGPD</h4>
             <ul>
-              <li><a href="#support">Instalación & Ayuda</a></li>
+              <li><a href="#support" data-umami-event="nav_support">Instalación & Ayuda</a></li>
               <li><a href="mailto:cvqprs@gmail.com">cvqprs@gmail.com</a></li>
               <li><a href="https://gist.github.com/cvqprs/127c0052032d3205fc83a11eb70ce0f9" target="_blank" rel="noopener">Privacidad</a></li>
             </ul>
@@ -1589,7 +1589,18 @@
           demoVideo.pause();
         }
       }
+
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('switch_showcase_tab', { tab: tabs[index]?.textContent?.trim() || String(index) });
+      }
     }
+
+    document.getElementById('langMenu')?.addEventListener('click', function(e) {
+      const link = e.target.closest('a');
+      if (link && window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('switch_language', { language: link.textContent.trim() });
+      }
+    });
 
     (function() {
       if (!window.matchMedia) return;
