@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>NovaCloud Pro — Upgrade Checkout</title>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="bb662aef-1666-4728-aac1-e25ac6ffcf75"></script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M10.5 21.5h11a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 11.4 12a4.5 4.5 0 0 0-.9 8.95z' fill='%23ffffff'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -675,7 +676,7 @@
                 autocapitalize="characters"
                 spellcheck="false"
               >
-              <button type="button" id="applyPromoBtn" class="btn-secondary">Apply Promo</button>
+              <button type="button" id="applyPromoBtn" class="btn-secondary" data-umami-event="click_demo_apply_promo">Apply Promo</button>
             </div>
             <span id="promoHint" style="font-size: 0.78rem; color: var(--text-soft);">
               Enter a promotional voucher to recalculate monthly seat pricing.
@@ -734,7 +735,7 @@
           </div>
         </div>
 
-        <button type="submit" form="checkoutForm" id="paySubmitBtn" class="btn-primary">
+        <button type="submit" form="checkoutForm" id="paySubmitBtn" class="btn-primary" data-umami-event="click_demo_pay">
           Pay $49.00
         </button>
         <p class="security-note">TLS encrypted sandbox checkout.</p>
@@ -744,7 +745,7 @@
 
   <footer class="footer-bar">
     <span>NovaCloud Staging Build v2.14.0-rc3 · Test Fixture</span>
-    <button type="button" id="resetDemoBtn" class="reset-link">Reset Demo</button>
+    <button type="button" id="resetDemoBtn" class="reset-link" data-umami-event="click_demo_reset">Reset Demo</button>
   </footer>
 
   <aside class="sandbox-bar" aria-label="BugAgent AI Sandbox Controls">
@@ -757,8 +758,8 @@
         <span class="sandbox-desc">Click <strong>Apply Promo</strong> above to trigger a sample HTTP 404, JS console error, and CSS overlap bug.</span>
       </div>
       <div class="sandbox-actions">
-        <a href="https://bugagentai.com/" class="sandbox-btn-outline">&larr; Back to bugagentai.com</a>
-        <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=demo-bug&amp;utm_medium=sandbox&amp;utm_campaign=demo_footer" class="sandbox-btn-primary" target="_blank" rel="noopener">Add BugAgent AI to Chrome</a>
+        <a href="https://bugagentai.com/" class="sandbox-btn-outline" data-umami-event="click_back_home">&larr; Back to bugagentai.com</a>
+        <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=demo-bug&amp;utm_medium=sandbox&amp;utm_campaign=demo_footer" class="sandbox-btn-primary" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Demo Sandbox)">Add BugAgent AI to Chrome</a>
       </div>
     </div>
   </aside>
