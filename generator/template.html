@@ -1189,12 +1189,12 @@
           </div>
         </div>
 
-        <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_navbar" class="btn btn-primary" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Navbar)">
+        <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_navbar" class="btn btn-primary js-store-cta" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Navbar)" data-edge-href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_navbar" data-edge-event="Add to Edge (Navbar)" data-edge-label="{{btn_add_to_edge}}">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
             <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
             <circle cx="12" cy="12" r="4"/>
           </svg>
-          {{btn_add_to_chrome}}
+          <span class="js-cta-label">{{btn_add_to_chrome}}</span>
         </a>
       </div>
     </div>
@@ -1213,12 +1213,18 @@
         {{hero_subtitle}}
       </p>
       <div class="hero-actions">
-        <a id="install" href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_hero" class="btn btn-primary btn-lg" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Hero)">
+        <a id="install" href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_hero" class="btn btn-primary btn-lg js-store-cta" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Hero)" data-edge-href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_hero" data-edge-event="Add to Edge (Hero)" data-edge-label="{{hero_cta_free_edge}}">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4"/></svg>
-          {{hero_cta_free}}
+          <span class="js-cta-label">{{hero_cta_free}}</span>
         </a>
         <a href="#screenshots" class="btn btn-outline btn-lg" data-umami-event="click_demo">{{hero_cta_demo}}</a>
       </div>
+      <p style="margin-top: 12px; font-size: 13px; color: var(--text-muted);">
+        {{hero_browser_support}}
+        <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=hero_badge" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600; text-decoration: none;" data-umami-event="Add to Chrome (Hero Note)">Chrome Web Store</a>
+        &amp;
+        <a href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=hero_badge" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600; text-decoration: none;" data-umami-event="Add to Edge (Hero Note)">{{footer_edge_store}}</a>
+      </p>
 
       <!-- Main Showcase Mockup -->
       <div class="hero-mockup-wrapper">
@@ -1380,7 +1386,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> {{free_feat_4}}</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> {{free_feat_5}}</li>
           </ul>
-          <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_free" class="btn btn-outline" style="width: 100%;" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Free Plan)">{{free_cta}}</a>
+          <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_free" class="btn btn-outline js-store-cta" style="width: 100%;" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Free Plan)" data-edge-href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_free" data-edge-event="Add to Edge (Free Plan)">{{free_cta}}</a>
         </div>
 
         <!-- PRO Plan -->
@@ -1399,7 +1405,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> {{pro_feat_4}}</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> {{pro_feat_5}}</li>
           </ul>
-          <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_pro" class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener" data-umami-event="Add to Chrome (PRO Plan)">{{pro_cta}}</a>
+          <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_pro" class="btn btn-primary js-store-cta" style="width: 100%;" target="_blank" rel="noopener" data-umami-event="Add to Chrome (PRO Plan)" data-edge-href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_pro" data-edge-event="Add to Edge (PRO Plan)">{{pro_cta}}</a>
         </div>
       </div>
     </div>
@@ -1530,6 +1536,7 @@
               <li><a href="#screenshots" data-umami-event="click_demo">{{nav_screenshots}}</a></li>
               <li><a href="#pricing" data-umami-event="click_pricing">{{nav_pricing}}</a></li>
               <li><a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_footer" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Footer)">Chrome Web Store</a></li>
+              <li><a href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_footer" target="_blank" rel="noopener" data-umami-event="Add to Edge (Footer)">{{footer_edge_store}}</a></li>
               <li><a href="https://www.youtube.com/@BugAgentAI?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=footer_yt" target="_blank" rel="noopener" data-umami-event="YouTube Channel (Footer)">{{footer_youtube}}</a></li>
             </ul>
           </div>
@@ -1638,6 +1645,22 @@
         }
       });
     });
+
+    // Switch store CTA buttons to Microsoft Edge Add-ons for Edge browsers
+    (function() {
+      if (!/\bEdg\//.test(navigator.userAgent)) return;
+      document.querySelectorAll('.js-store-cta').forEach(function(el) {
+        const edgeHref = el.getAttribute('data-edge-href');
+        const edgeEvent = el.getAttribute('data-edge-event');
+        const edgeLabel = el.getAttribute('data-edge-label');
+        if (edgeHref) el.setAttribute('href', edgeHref);
+        if (edgeEvent) el.setAttribute('data-umami-event', edgeEvent);
+        if (edgeLabel) {
+          const labelEl = el.querySelector('.js-cta-label');
+          if (labelEl) labelEl.textContent = edgeLabel;
+        }
+      });
+    })();
   </script>
 </body>
 </html>

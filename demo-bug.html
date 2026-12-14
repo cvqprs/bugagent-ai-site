@@ -759,12 +759,23 @@
       </div>
       <div class="sandbox-actions">
         <a href="https://bugagentai.com/" class="sandbox-btn-outline" data-umami-event="click_back_home">&larr; Back to bugagentai.com</a>
-        <a href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=demo-bug&amp;utm_medium=sandbox&amp;utm_campaign=demo_footer" class="sandbox-btn-primary" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Demo Sandbox)">Add BugAgent AI to Chrome</a>
+        <a id="sandboxStoreCta" href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=demo-bug&amp;utm_medium=sandbox&amp;utm_campaign=demo_footer" class="sandbox-btn-primary" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Demo Sandbox)">Add BugAgent AI to Chrome</a>
       </div>
     </div>
   </aside>
 
   <script>
+    (function () {
+      if (/\bEdg\//.test(navigator.userAgent)) {
+        const storeCta = document.getElementById('sandboxStoreCta');
+        if (storeCta) {
+          storeCta.setAttribute('href', 'https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=demo-bug&utm_medium=sandbox&utm_campaign=demo_footer');
+          storeCta.setAttribute('data-umami-event', 'Add to Edge (Demo Sandbox)');
+          storeCta.textContent = 'Add BugAgent AI to Edge';
+        }
+      }
+    })();
+
     (function () {
       const SUBTOTAL_DISPLAY = '$49.00';
       const applyPromoBtn = document.getElementById('applyPromoBtn');
