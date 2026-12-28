@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BugAgent AI — Jira・GitHub・Linear・Notion向けAIバグ報告</title>
-  <meta name="description" content="バグ報告を自動化。Zero-PIIの操作履歴（Click Breadcrumbs）を受動記録し、画面キャプチャや404/500ログをClaude・Gemini・OpenAI・ローカルOllamaで解析して数秒でJira起票。">
+  <meta name="description" content="Jira・GitHub Issues・Linear向けAIバグ報告を1クリックで生成。画面キャプチャ・404/500ログ・安全な操作履歴を記録し、Claude・Gemini・OpenAI・ローカルOllamaで解析。">
   <link rel="canonical" href="https://bugagentai.com/ja/">
   <link rel="alternate" hreflang="x-default" href="https://bugagentai.com/">
   <link rel="alternate" hreflang="en" href="https://bugagentai.com/">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bugagentai.com/ja/">
   <meta property="og:title" content="BugAgent AI — Jira・GitHub・Linear・Notion向けAIバグ報告">
-  <meta property="og:description" content="GitHub Issues・Linear・Jira・Notionへ1クリックでバグ報告を直接送信。Zero-PII操作履歴・404/500ログ・Claude・Gemini・OpenAI・ローカルOllama対応。">
+  <meta property="og:description" content="Jira・GitHub Issues・Linearへ1クリックでバグ報告を直接送信。安全な操作履歴・404/500ログ・Claude・Gemini・OpenAI・ローカルOllama対応。">
   <meta property="og:image" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
   <meta property="og:image:secure_url" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -33,7 +33,7 @@
   <meta name="twitter:domain" content="bugagentai.com">
   <meta name="twitter:url" content="https://bugagentai.com/ja/">
   <meta name="twitter:title" content="BugAgent AI — Jira・GitHub・Linear・Notion向けAIバグ報告">
-  <meta name="twitter:description" content="GitHub Issues・Linear・Jira・Notionへ1クリックでバグ報告を直接送信。Zero-PII操作履歴・404/500ログ・Claude・Gemini・OpenAI・ローカルOllama対応。">
+  <meta name="twitter:description" content="Jira・GitHub Issues・Linearへ1クリックでバグ報告を直接送信。安全な操作履歴・404/500ログ・Claude・Gemini・OpenAI・ローカルOllama対応。">
   <meta name="twitter:image" content="https://bugagentai.com/assets/og-image-1200x630.jpg">
 
   <!-- Umami Cloud Privacy-Friendly Analytics -->
@@ -51,7 +51,7 @@
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Google Chrome, macOS, Windows, Linux, ChromeOS",
     "softwareVersion": "4.0.1",
-    "description": "バグ報告を自動化。Zero-PIIの操作履歴（Click Breadcrumbs）を受動記録し、画面キャプチャや404/500ログをClaude・Gemini・OpenAI・ローカルOllamaで解析して数秒でJira起票。",
+    "description": "Jira・GitHub Issues・Linear向けAIバグ報告を1クリックで生成。画面キャプチャ・404/500ログ・安全な操作履歴を記録し、Claude・Gemini・OpenAI・ローカルOllamaで解析。",
     "image": "https://bugagentai.com/assets/og-image-1200x630.jpg",
     "downloadUrl": "https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl",
     "screenshot": [
@@ -1213,9 +1213,9 @@
         <span class="badge-dot" aria-hidden="true">•</span>
         <span>完全なプライバシー (BYOK & ローカルAI)</span>
       </div>
-      <h1 class="hero-title">BugAgent AI で Jira のバグ報告を数秒で <span>自動化する</span></h1>
+      <h1 class="hero-title">Jira・GitHub・Linear のバグ報告を1クリックで自動生成 — <span>BugAgent AI</span></h1>
       <p class="hero-subtitle">
-        QAエンジニア・テスター・PM向けの自律型AI QAエージェント。Zero-PIIのユーザー操作履歴（Breadcrumbs）、画面キャプチャ、404/500ログを記録し、Claude・Gemini・OpenAI・オフラインOllamaで解析してタブを離れずJira起票できます。
+        開発者・QAエンジニア・プロダクトチーム向けのローカルファーストAI QAアシスタント。画面の不具合・HTTP 404/500ログ・パスワードを除外した操作履歴を記録し、Anthropic Claude・Google Gemini・OpenAI・100%オフラインのOllamaで解析して、タブを離れずJira・GitHub・Linearへ起票できます。
       </p>
       <div class="hero-actions">
         <a id="install" href="https://chromewebstore.google.com/detail/ifligmhoakpphcdinajnmefdopaallbl?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_hero" class="btn btn-primary btn-lg js-store-cta" target="_blank" rel="noopener" data-umami-event="Add to Chrome (Hero)" data-edge-href="https://microsoftedge.microsoft.com/addons/detail/bugagent-ai-bug-reports/daciofdgmkkflhjeledclhljchobknja?utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=cta_hero" data-edge-event="Add to Edge (Hero)" data-edge-label="Edgeに追加 — 無料">
@@ -1261,8 +1261,8 @@
           <div class="feature-icon-badge">
             <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
           </div>
-          <h3>Zero-PII Auto-Repro Recorder（操作履歴記録）</h3>
-          <p>クリックやフォーム入力、SPA遷移を受動記録し時系列の再現手順を生成（<strong>Zero-PII・パスワード除外</strong>）— 動画録画より約100倍軽量。1クリックでJira Wikiへ挿入、またはAIへ直接連携。<strong>⌘+Shift+S</strong> / <strong>Alt+Shift+S</strong>・D&amp;D対応。</p>
+          <h3>Auto-Repro Recorder（安全な操作履歴記録）</h3>
+          <p>クリックやフォーム入力、SPA遷移を受動記録し時系列の再現手順を生成（<strong>100%ローカル・パスワード除外</strong>）— 動画録画より約100倍軽量。AIへ直接連携しJira・GitHub・Linearへ出力。<strong>⌘+Shift+S</strong> / <strong>Alt+Shift+S</strong>・D&amp;D対応。</p>
         </div>
 
         <!-- Feature 2 -->
@@ -1323,7 +1323,7 @@
       </div>
 
       <div class="showcase-tabs">
-        <button type="button" class="tab-btn active" onclick="switchTab(0)">▶ v4.0 ライブ動画デモ</button>
+        <button type="button" class="tab-btn active" onclick="switchTab(0)">▶ プロダクト紹介動画</button>
         <button type="button" class="tab-btn" onclick="switchTab(1)">1. マルチトラッカー設定 (v4.0)</button>
         <button type="button" class="tab-btn" onclick="switchTab(2)">2. GitHub & Linear直接API</button>
         <button type="button" class="tab-btn" onclick="switchTab(3)">3. 4つのAIエンジン (2026)</button>
@@ -1344,9 +1344,9 @@
           preload="metadata"
           width="1280"
           height="720"
-          poster="../assets/demo-poster-v4.0-1280x720.jpg"
+          poster="../assets/demo-poster-flagship-1280x720.jpg"
         >
-          <source src="../assets/bugagent-ai-demo-v4.0.mp4" type="video/mp4">
+          <source src="../assets/bugagent-ai-promo-flagship.mp4" type="video/mp4">
           <a href="../assets/bugagent-ai-demo-v1.6.gif">BugAgent AI Demo</a>
         </video>
         <img id="shot-1" class="showcase-media" src="../assets/screenshot-1-multi-tracker-onboarding-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="One AI QA Tool for Jira, GitHub, Linear &amp; Notion">
@@ -1355,11 +1355,11 @@
         <img id="shot-4" class="showcase-media" src="../assets/screenshot-4-multi-platform-history-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Multi-Platform Submission History &amp; Slack/Teams Sharing">
         <img id="shot-5" class="showcase-media" src="../assets/screenshot-5-10s-api-setup-guides-1280x800.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Built-in 10s Setup Guides &amp; Video Tutorials">
         <div class="showcase-media-bar">
-          <span>ライブデモ v4.0：GitHub PATとClaude AIを連携 → 404ログ＆再現手順付きGitHub Issueを1クリック作成</span>
+          <span>プロダクト紹介動画（49秒）：Jira・GitHub・Linear向け1クリックAIバグ報告（Claude・Gemini・OpenAI・Ollama対応）</span>
           <div class="showcase-media-links">
             <span>直接ファイル:</span>
-            <a class="media-pill-link" href="../assets/bugagent-ai-demo-v4.0.mp4" target="_blank" rel="noopener" data-umami-event="Demo Video Open MP4">MP4 (2.7 MB)</a>
-            <a class="media-pill-link" href="https://www.youtube.com/watch?v=5hJdVhkEQmI&amp;utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=showcase_yt" target="_blank" rel="noopener" data-umami-event="YouTube Full Demo (Showcase)">▶ Watch on YouTube</a>
+            <a class="media-pill-link" href="../assets/bugagent-ai-promo-flagship.mp4" target="_blank" rel="noopener" data-umami-event="Demo Video Open MP4">MP4 (2.4 MB)</a>
+            <a class="media-pill-link" href="https://www.youtube.com/watch?v=yPGDsTwbPkY&amp;utm_source=bugagentai.com&amp;utm_medium=website&amp;utm_campaign=showcase_yt" target="_blank" rel="noopener" data-umami-event="YouTube Full Demo (Showcase)">▶ Watch on YouTube</a>
           </div>
         </div>
       </div>
